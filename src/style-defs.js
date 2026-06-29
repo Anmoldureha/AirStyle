@@ -27,7 +27,17 @@ const COLORS = [
 ];
 
 export function generateThumbs(size = 64) {
-  return COLORS.map((color) => {
+  return COLORS.map((color, index) => {
+    if (index === 1) {
+      const img = new Image();
+      img.src = 'assets/cyberpunk-filter.png';
+      return img;
+    }
+    if (index === 7) {
+      const img = new Image();
+      img.src = 'assets/sketch-filter.png';
+      return img;
+    }
     const c = document.createElement('canvas');
     c.width = size;
     c.height = size;

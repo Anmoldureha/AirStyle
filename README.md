@@ -6,6 +6,11 @@ Open your hand, and the AI reads the gesture to transform your face into a compl
 
 **16 styles. One hand movement. Zero clicks.**
 
+<p align="center">
+  <img src="assets/cyberpunk-filter.png" width="48%" alt="Cyberpunk/Neon Filter Preview" />
+  <img src="assets/sketch-filter.png" width="48%" alt="Pencil Sketch Filter Preview" />
+</p>
+
 ## ✨ Features
 - **Real-Time Hand Tracking**: Uses MediaPipe for robust, on-device hand tracking.
 - **16 Unique Art Styles**: Cycle through carefully curated filters and styles without touching your keyboard.
