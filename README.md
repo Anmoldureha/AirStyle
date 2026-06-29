@@ -29,7 +29,7 @@ Open your hand, and the AI reads the gesture to transform your face into a compl
 > 
 > This is what personal projects look like in 2026."
 
-*Inspired heavily by Viet Nguyen's work.*
+*Inspired heavily by Viet Nguyen's work, originally shared in [this post on X by Vaibhav Sisinty](https://x.com/VaibhavSisinty/status/2070798092295864336) (watch the [original video demo here](https://x.com/VaibhavSisinty/status/2070798092295864336/video/1)).*
 
 ---
 
