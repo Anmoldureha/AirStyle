@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>webcam-masti</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="loading-screen">
+      <div class="spinner"></div>
+      <p id="loading-status">Initializing...</p>
+      <div id="loading-progress"><div id="loading-bar"></div></div>
+    </div>
+
+    <video id="webcam" autoplay playsinline muted></video>
+    <canvas id="display"></canvas>
+
+    <div id="hud-top">
+      <div id="style-badge">Normal</div>
+      <div id="fps-badge"></div>
+      <button id="vcam-toggle" class="hidden">🎥 Virtual Camera: OFF</button>
+    </div>
+
+    <div id="page-indicator"></div>
+    <div id="gesture-hint"></div>
+    <div id="thumbnails"></div>
+
+    <div id="error-screen" class="hidden">
+      <p id="error-message"></p>
+      <button id="error-retry">Retry</button>
+    </div>
+
+    <div id="screenshot-flash" class="hidden"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

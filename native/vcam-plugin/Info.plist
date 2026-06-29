@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key>
+  <string>en</string>
+  <key>CFBundleExecutable</key>
+  <string>vcam-plugin</string>
+  <key>CFBundleIdentifier</key>
+  <string>com.webcammasti.vcam-plugin</string>
+  <key>CFBundleInfoDictionaryVersion</key>
+  <string>6.0</string>
+  <key>CFBundleName</key>
+  <string>Webcam Masti Virtual Camera</string>
+  <key>CFBundlePackageType</key>
+  <string>BNDL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.0.0</string>
+  <key>CFBundleVersion</key>
+  <string>1</string>
+  <key>CMIOHardwarePlugIn</key>
+  <true/>
+  <key>CFPlugInFactories</key>
+  <dict>
+    <key>1A5B7F96-AC6A-4A7B-8B39-DDB7CCAF59BE</key>
+    <string>CMIOHardwarePlugInCreate</string>
+  </dict>
+  <key>CFPlugInTypes</key>
+  <dict>
+    <key>30010C1C-93BF-11D8-8B5B-000A95AF9C6A</key>
+    <array>
+      <string>1A5B7F96-AC6A-4A7B-8B39-DDB7CCAF59BE</string>
+    </array>
+  </dict>
+</dict>
+</plist>
