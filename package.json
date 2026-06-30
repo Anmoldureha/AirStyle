@@ -1,6 +1,7 @@
 {
   "name": "webcam-masti",
   "version": "1.0.0",
+  "description": "A real-time virtual camera and filter application that styles your webcam feed in real-time using hand gestures (framing, pinching to cycle styles, and thumbs up to take screenshots).",
   "private": true,
   "type": "module",
   "main": "electron/main.cjs",

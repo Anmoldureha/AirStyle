@@ -1,15 +1,23 @@
 # AirStyle 🎨
 
-AirStyle is a real-time virtual camera and filter application that transforms your face into 16 different visual styles—Van Gogh, Neon, Anime, Pop art, Graffiti, and more—all triggered by simply moving your hands. 
+AirStyle is a real-time virtual camera and filter application that transforms your face into 16 different visual styles—Van Gogh, Neon, Anime, Pop art, Graffiti, and more—all controlled entirely by hand gestures.
 
-Open your hand, and the AI reads the gesture to transform your face into a completely different art style, almost instantly.
+By framing your face or region of interest with both hands, the AI defines the stylized window. Pinch your fingers to cycle through filters, or give a thumbs-up to instantly snap a screenshot.
 
-**16 styles. One hand movement. Zero clicks.**
+**16 styles. Natural hand gestures. Zero clicks.**
 
 <p align="center">
   <img src="assets/cyberpunk-filter.png" width="48%" alt="Cyberpunk/Neon Filter Preview" />
   <img src="assets/sketch-filter.png" width="48%" alt="Pencil Sketch Filter Preview" />
 </p>
+
+## 🖐️ Gesture Controls
+
+Control the application seamlessly using on-camera hand gestures:
+- **Frame Region (✋ Both Hands)**: Show both hands to define the bounding box for the filter.
+- **Next Style (🤏 Right Pinch)**: Pinch your right index and thumb to cycle to the next art style.
+- **Previous Style (🤏 Left Pinch)**: Pinch your left index and thumb to cycle to the previous art style.
+- **Take Screenshot (👍 Thumbs Up)**: Give a thumbs-up gesture to take a screenshot of your stylized feed.
 
 ## ✨ Features
 - **Real-Time Hand Tracking**: Uses MediaPipe for robust, on-device hand tracking.
